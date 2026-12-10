@@ -1,0 +1,62 @@
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.schnurritv.sexmod;
+
+/*
+ * Renamed from com.schnurritv.sexmod.cd
+ */
+public enum cd_0 {
+    Vags,
+    Snis,
+    Suk,
+    Snok,
+    Orpu,
+    Dovni,
+    Ahza,
+    Zarbu,
+    Rupli,
+    Kagri,
+    Nud,
+    Gox,
+    Vum,
+    Snek,
+    Aglo,
+    Givlu,
+    Gukle,
+    Vutu,
+    Evni,
+    Kakla,
+    Tuks,
+    Nev,
+    Kugs,
+    Sneks,
+    Vihli,
+    Snuppu,
+    Sogi,
+    Guldo,
+    Durbi,
+    Hikbu,
+    Guv,
+    San,
+    Ken,
+    Nern,
+    Zogni,
+    Ahze,
+    Snoblo,
+    Snoggi,
+    Nutro,
+    Vekda,
+    Morn,
+    Snogs,
+    Teg,
+    Tigs,
+    Rokko,
+    Oblu,
+    Tihzi,
+    Mohru,
+    Sahsu,
+    Mahlu;
+
+}
+
